@@ -1,0 +1,39 @@
+[project]
+name = "llm-openuncensored"
+version = "0.1.0"
+description = "LLM plugin for uncensored and abliterated models hosted by OpenUncensored"
+readme = "README.md"
+authors = [{name = "Dhruv Atreja"}]
+license = "Apache-2.0"
+requires-python = ">=3.10"
+keywords = ["llm", "llm-plugin", "uncensored", "abliterated", "openuncensored"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "llm>=0.26",
+    "httpx",
+]
+
+[project.urls]
+Homepage = "https://github.com/DhruvAtreja/llm-openuncensored"
+Changelog = "https://github.com/DhruvAtreja/llm-openuncensored/releases"
+Issues = "https://github.com/DhruvAtreja/llm-openuncensored/issues"
+CI = "https://github.com/DhruvAtreja/llm-openuncensored/actions"
+OpenUncensored = "https://openuncensored.com/"
+
+[project.entry-points.llm]
+openuncensored = "llm_openuncensored"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["llm_openuncensored"]
+
+[dependency-groups]
+dev = ["pytest"]
